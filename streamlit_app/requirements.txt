@@ -1,0 +1,13 @@
+streamlit
+numpy
+pillow
+tensorflow
+opencv-python
+mediapipe
+joblib
+tensorflow
+pathlib
+kagglehub
+pandas
+torch
+scikit-learn
